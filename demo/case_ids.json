@@ -1,0 +1,86 @@
+[
+  {
+    "id": "925d3784-1fa1-4314-8c5f-ad541f3d280c",
+    "title": "Define 3 migration stages: Setup \u2192 Deployment \u2192 Validation",
+    "layer": "stage_structure",
+    "created_at": "2026-03-14T07:07:07Z"
+  },
+  {
+    "id": "2b8c1ca1-e699-4219-9cf6-070acaf7586e",
+    "title": "Define correlation identifier convention \u2014 app_name tag across all cases/monitors",
+    "layer": "stage_structure",
+    "created_at": "2026-03-14T07:07:08Z"
+  },
+  {
+    "id": "458d445a-ee59-4142-b9ae-b17e6c555d2e",
+    "title": "Decide project org model: one project per app vs stage-based grouping",
+    "layer": "stage_structure",
+    "created_at": "2026-03-14T07:07:08Z"
+  },
+  {
+    "id": "1a0f359e-5152-463e-a0c3-d66c92811e0d",
+    "title": "Build Setup stage case template \u2014 DD org provisioning checklist",
+    "layer": "case_templates",
+    "created_at": "2026-03-14T07:07:09Z"
+  },
+  {
+    "id": "5d4888cf-6005-40ab-8747-d829bb466fec",
+    "title": "Build Deployment stage case template \u2014 log pipeline + monitor creation",
+    "layer": "case_templates",
+    "created_at": "2026-03-14T07:07:09Z"
+  },
+  {
+    "id": "5667c45b-3305-4911-9082-dc05d1164186",
+    "title": "Build Validation stage case template \u2014 SLO sign-off",
+    "layer": "case_templates",
+    "created_at": "2026-03-14T07:07:10Z"
+  },
+  {
+    "id": "011cc57a-203d-407f-9319-f67069e4c6fb",
+    "title": "Create Setup stage DD Notebook \u2014 provisioning runbook with live agent check",
+    "layer": "runbooks_notebooks",
+    "created_at": "2026-03-14T07:07:10Z"
+  },
+  {
+    "id": "3bbe6ed8-68d9-4b26-b0eb-cdddea392cac",
+    "title": "Create Deployment stage DD Notebook \u2014 log ingestion + monitor health",
+    "layer": "runbooks_notebooks",
+    "created_at": "2026-03-14T07:07:11Z"
+  },
+  {
+    "id": "2f7e27fa-c57f-4482-86ae-7ef9eddb6f0f",
+    "title": "Create Validation stage DD Notebook \u2014 SLO status + sign-off template",
+    "layer": "runbooks_notebooks",
+    "created_at": "2026-03-14T07:07:11Z"
+  },
+  {
+    "id": "d1e940d3-ee3f-4d1d-9e8d-c2b7b11f8acf",
+    "title": "Define 3 KPIs trackable from Case Management analytics",
+    "layer": "kpi_tracking",
+    "created_at": "2026-03-14T07:07:12Z"
+  },
+  {
+    "id": "3f1ff33b-01ae-4244-be96-f5730ca37cb3",
+    "title": "Show how Case analytics surfaces migration KPIs \u2014 screenshot for demo deck",
+    "layer": "kpi_tracking",
+    "created_at": "2026-03-14T07:07:12Z"
+  },
+  {
+    "id": "6eb7a8d0-d2c9-491b-be37-c076b2af6362",
+    "title": "Build 5-slide demo deck for Team 2 (20 min slot)",
+    "layer": "demo_prep",
+    "created_at": "2026-03-14T07:07:13Z"
+  },
+  {
+    "id": "2cda61e7-f75f-4deb-b0aa-4928bb2acf07",
+    "title": "Coordinate with Team 1 on stage names and case tagging convention",
+    "layer": "demo_prep",
+    "created_at": "2026-03-14T07:07:13Z"
+  },
+  {
+    "id": "637e6993-6c9e-42a5-835f-a4030d391555",
+    "title": "Coordinate with Team 3 on case structure for automation compatibility",
+    "layer": "demo_prep",
+    "created_at": "2026-03-14T07:07:14Z"
+  }
+]
