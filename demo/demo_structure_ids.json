@@ -1,0 +1,380 @@
+{
+  "case_types": [
+    {
+      "id": "e2fabea1-9a71-48e3-bc46-2427883e6b67",
+      "name": "Discover"
+    },
+    {
+      "id": "22cc9421-3c5d-4662-8a41-e7bcee2c81fe",
+      "name": "Design"
+    },
+    {
+      "id": "cbbdb223-a29b-4fc4-95b2-3798ab6767fb",
+      "name": "Build"
+    },
+    {
+      "id": "a52cfb54-e107-476d-bf51-3f0388347398",
+      "name": "Validate"
+    }
+  ],
+  "projects": [
+    {
+      "id": "3e1376a8-27da-488d-a96c-805d323dd1be",
+      "name": "Payments \u2014 Logs Migration",
+      "key": "PAYLOG"
+    },
+    {
+      "id": "eb8b3959-7744-4392-b88d-6de3312c6008",
+      "name": "Payments \u2014 APM Migration",
+      "key": "PAYAPM"
+    },
+    {
+      "id": "a195d942-778f-4f94-a7e1-cf1b62fdef57",
+      "name": "Identity \u2014 Logs Migration",
+      "key": "IDNLOG"
+    },
+    {
+      "id": "5156df04-ba5e-4508-b755-d7f4d0782bbf",
+      "name": "Checkout \u2014 APM Migration",
+      "key": "CHKAPM"
+    }
+  ],
+  "cases": [
+    {
+      "id": "07705108-6917-421c-a69f-dbec97efb98d",
+      "project_key": "PAYLOG",
+      "stage": "Discover",
+      "status": "CLOSED",
+      "title": "Inventory all log sources and emitting services"
+    },
+    {
+      "id": "82e927b8-4c2c-4025-8e2e-445f1d431c3e",
+      "project_key": "PAYLOG",
+      "stage": "Discover",
+      "status": "CLOSED",
+      "title": "Estimate daily ingest volume (GB/day)"
+    },
+    {
+      "id": "2222cfe9-f937-460f-83a7-0e17bfd571ef",
+      "project_key": "PAYLOG",
+      "stage": "Discover",
+      "status": "CLOSED",
+      "title": "Identify log formats in use (JSON, syslog, plain text)"
+    },
+    {
+      "id": "87f57cdd-f3ad-4dcc-b899-9e361caf4977",
+      "project_key": "PAYLOG",
+      "stage": "Design",
+      "status": "CLOSED",
+      "title": "Define pipeline processor chain"
+    },
+    {
+      "id": "304147c3-2fa8-4c71-b8e7-4c167e890f1a",
+      "project_key": "PAYLOG",
+      "stage": "Design",
+      "status": "CLOSED",
+      "title": "Define index pattern and retention policy"
+    },
+    {
+      "id": "955ca046-789e-46c6-9509-5639cb4999fe",
+      "project_key": "PAYLOG",
+      "stage": "Design",
+      "status": "CLOSED",
+      "title": "Define exclusion filters for noisy log sources"
+    },
+    {
+      "id": "e9d7c27e-6162-4dcd-bfed-1bf85f961d60",
+      "project_key": "PAYLOG",
+      "stage": "Build",
+      "status": "IN_PROGRESS",
+      "title": "Create Datadog log pipeline with agreed processors"
+    },
+    {
+      "id": "fce801cf-df5e-4f53-8351-f6e07cad4dba",
+      "project_key": "PAYLOG",
+      "stage": "Build",
+      "status": "IN_PROGRESS",
+      "title": "Configure index rules and exclusion filters"
+    },
+    {
+      "id": "54af7401-799b-4852-b0d9-d5baefed0707",
+      "project_key": "PAYLOG",
+      "stage": "Build",
+      "status": "IN_PROGRESS",
+      "title": "Create log-based monitors: error rate and volume drop"
+    },
+    {
+      "id": "9428834a-1a3a-4f49-96df-3134340a7f20",
+      "project_key": "PAYLOG",
+      "stage": "Validate",
+      "status": "OPEN",
+      "title": "Confirm >100 logs/min sustained for 24hrs"
+    },
+    {
+      "id": "db10eca6-b1d6-4e2e-be27-7d7ee1030a7b",
+      "project_key": "PAYLOG",
+      "stage": "Validate",
+      "status": "OPEN",
+      "title": "Validate pipeline parsing accuracy on live logs"
+    },
+    {
+      "id": "2757661d-8e25-46e9-a183-aade12a1514f",
+      "project_key": "PAYLOG",
+      "stage": "Validate",
+      "status": "OPEN",
+      "title": "Team sign-off on log volume SLO"
+    },
+    {
+      "id": "b3590248-6748-4029-8663-847a1bb91137",
+      "project_key": "PAYAPM",
+      "stage": "Discover",
+      "status": "CLOSED",
+      "title": "Map service dependencies and downstream calls"
+    },
+    {
+      "id": "95472e1c-8c99-4ffc-b8cf-52000a49f28a",
+      "project_key": "PAYAPM",
+      "stage": "Discover",
+      "status": "CLOSED",
+      "title": "Identify instrumentation method (auto vs manual tracing)"
+    },
+    {
+      "id": "67cb55bc-f9c2-4a0e-950e-b5c70b6b400e",
+      "project_key": "PAYAPM",
+      "stage": "Discover",
+      "status": "CLOSED",
+      "title": "Confirm service naming convention and environment tags"
+    },
+    {
+      "id": "fb3f8c29-d8cd-4614-ac6b-de460cf1c0eb",
+      "project_key": "PAYAPM",
+      "stage": "Design",
+      "status": "IN_PROGRESS",
+      "title": "Define APM SLO targets (latency p99, error rate)"
+    },
+    {
+      "id": "3d18f7c4-b008-4e0e-a9fa-8196f16014aa",
+      "project_key": "PAYAPM",
+      "stage": "Design",
+      "status": "IN_PROGRESS",
+      "title": "Plan agent deployment strategy (rolling vs blue-green)"
+    },
+    {
+      "id": "e78baac4-574e-4981-8859-7d5ec4179e63",
+      "project_key": "PAYAPM",
+      "stage": "Design",
+      "status": "IN_PROGRESS",
+      "title": "Define custom span tags for business context"
+    },
+    {
+      "id": "5e918386-90da-4da0-957d-160670e933a9",
+      "project_key": "PAYAPM",
+      "stage": "Build",
+      "status": "OPEN",
+      "title": "Deploy Datadog agent with APM enabled"
+    },
+    {
+      "id": "248bfeec-4501-4b66-8a3f-a46355ee02f6",
+      "project_key": "PAYAPM",
+      "stage": "Build",
+      "status": "OPEN",
+      "title": "Instrument service and confirm traces in APM"
+    },
+    {
+      "id": "fd1ec54e-7e09-432e-8442-e16650f6eab7",
+      "project_key": "PAYAPM",
+      "stage": "Build",
+      "status": "OPEN",
+      "title": "Create APM monitors: latency p99 and error rate"
+    },
+    {
+      "id": "988f20fe-a062-47a3-b2c6-cfc4d2dbbd84",
+      "project_key": "PAYAPM",
+      "stage": "Validate",
+      "status": "OPEN",
+      "title": "Confirm end-to-end trace coverage across service entry points"
+    },
+    {
+      "id": "54d4f447-a168-4b70-8294-ee4bb613c951",
+      "project_key": "PAYAPM",
+      "stage": "Validate",
+      "status": "OPEN",
+      "title": "Validate p99 latency baseline over 7 days"
+    },
+    {
+      "id": "eebd4389-3a8d-4d11-a8b5-122373f8980e",
+      "project_key": "PAYAPM",
+      "stage": "Validate",
+      "status": "OPEN",
+      "title": "Team sign-off on APM SLO"
+    },
+    {
+      "id": "5d742524-7fc3-4270-a4cb-687db3185f3b",
+      "project_key": "IDNLOG",
+      "stage": "Discover",
+      "status": "IN_PROGRESS",
+      "title": "Inventory all log sources and emitting services"
+    },
+    {
+      "id": "a1c70d77-1a01-44fb-a366-a7ce4a49d781",
+      "project_key": "IDNLOG",
+      "stage": "Discover",
+      "status": "IN_PROGRESS",
+      "title": "Estimate daily ingest volume (GB/day)"
+    },
+    {
+      "id": "5933ffab-50e7-44f4-9239-a0bf6adb6de8",
+      "project_key": "IDNLOG",
+      "stage": "Discover",
+      "status": "IN_PROGRESS",
+      "title": "Identify log formats in use (JSON, syslog, plain text)"
+    },
+    {
+      "id": "b2ca2c64-2d4e-4677-8345-ffa4cde4f4a0",
+      "project_key": "IDNLOG",
+      "stage": "Design",
+      "status": "OPEN",
+      "title": "Define pipeline processor chain"
+    },
+    {
+      "id": "0abf5cfd-9e12-427f-988d-9dcacc95d97b",
+      "project_key": "IDNLOG",
+      "stage": "Design",
+      "status": "OPEN",
+      "title": "Define index pattern and retention policy"
+    },
+    {
+      "id": "9e5591c7-1eed-42cc-af1f-f4ea8e4a9182",
+      "project_key": "IDNLOG",
+      "stage": "Design",
+      "status": "OPEN",
+      "title": "Define exclusion filters for noisy log sources"
+    },
+    {
+      "id": "19390ea5-2503-415a-977f-15de34b89324",
+      "project_key": "IDNLOG",
+      "stage": "Build",
+      "status": "OPEN",
+      "title": "Create Datadog log pipeline with agreed processors"
+    },
+    {
+      "id": "93fcfbbd-812f-4edf-8382-6fca4c62fb61",
+      "project_key": "IDNLOG",
+      "stage": "Build",
+      "status": "OPEN",
+      "title": "Configure index rules and exclusion filters"
+    },
+    {
+      "id": "bed0eb93-50fd-456e-903d-caa95b0b629a",
+      "project_key": "IDNLOG",
+      "stage": "Build",
+      "status": "OPEN",
+      "title": "Create log-based monitors: error rate and volume drop"
+    },
+    {
+      "id": "3c44c3d6-b813-4626-a554-a55d5f3b8e3c",
+      "project_key": "IDNLOG",
+      "stage": "Validate",
+      "status": "OPEN",
+      "title": "Confirm >100 logs/min sustained for 24hrs"
+    },
+    {
+      "id": "896c6bdd-9831-4a4c-8ee5-d6590aaefae0",
+      "project_key": "IDNLOG",
+      "stage": "Validate",
+      "status": "OPEN",
+      "title": "Validate pipeline parsing accuracy on live logs"
+    },
+    {
+      "id": "8b449fe7-8680-4019-a168-26b3b92f644b",
+      "project_key": "IDNLOG",
+      "stage": "Validate",
+      "status": "OPEN",
+      "title": "Team sign-off on log volume SLO"
+    },
+    {
+      "id": "aeb6d2be-49f7-4b47-9358-868f2e7c9554",
+      "project_key": "CHKAPM",
+      "stage": "Discover",
+      "status": "OPEN",
+      "title": "Map service dependencies and downstream calls"
+    },
+    {
+      "id": "495b3a14-023f-41f5-bbbd-14a9b8b73383",
+      "project_key": "CHKAPM",
+      "stage": "Discover",
+      "status": "OPEN",
+      "title": "Identify instrumentation method (auto vs manual tracing)"
+    },
+    {
+      "id": "3b381b05-9a45-46ae-a615-8be4dca83fa5",
+      "project_key": "CHKAPM",
+      "stage": "Discover",
+      "status": "OPEN",
+      "title": "Confirm service naming convention and environment tags"
+    },
+    {
+      "id": "35ad3135-41ab-4811-aa03-9017a1067168",
+      "project_key": "CHKAPM",
+      "stage": "Design",
+      "status": "OPEN",
+      "title": "Define APM SLO targets (latency p99, error rate)"
+    },
+    {
+      "id": "49218c6a-7210-4ef7-b4dc-628190626369",
+      "project_key": "CHKAPM",
+      "stage": "Design",
+      "status": "OPEN",
+      "title": "Plan agent deployment strategy (rolling vs blue-green)"
+    },
+    {
+      "id": "a21ef968-3072-4400-b2d9-5407c0be8c06",
+      "project_key": "CHKAPM",
+      "stage": "Design",
+      "status": "OPEN",
+      "title": "Define custom span tags for business context"
+    },
+    {
+      "id": "4962a5e6-302b-4b87-bf33-651d28ef4ad9",
+      "project_key": "CHKAPM",
+      "stage": "Build",
+      "status": "OPEN",
+      "title": "Deploy Datadog agent with APM enabled"
+    },
+    {
+      "id": "ea00f067-84df-49ae-84c3-25d40383c98f",
+      "project_key": "CHKAPM",
+      "stage": "Build",
+      "status": "OPEN",
+      "title": "Instrument service and confirm traces in APM"
+    },
+    {
+      "id": "9b33362b-424a-4ddf-8924-c24bae9396d1",
+      "project_key": "CHKAPM",
+      "stage": "Build",
+      "status": "OPEN",
+      "title": "Create APM monitors: latency p99 and error rate"
+    },
+    {
+      "id": "92e72708-5162-4150-beb8-e2004e2d331f",
+      "project_key": "CHKAPM",
+      "stage": "Validate",
+      "status": "OPEN",
+      "title": "Confirm end-to-end trace coverage across service entry points"
+    },
+    {
+      "id": "d38031a4-a961-4cab-b86f-350c6e02271e",
+      "project_key": "CHKAPM",
+      "stage": "Validate",
+      "status": "OPEN",
+      "title": "Validate p99 latency baseline over 7 days"
+    },
+    {
+      "id": "01fc04f7-322e-4111-b384-eebe864fee7f",
+      "project_key": "CHKAPM",
+      "stage": "Validate",
+      "status": "OPEN",
+      "title": "Team sign-off on APM SLO"
+    }
+  ]
+}
